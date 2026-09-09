@@ -81,7 +81,7 @@ body {
 
     display: flex;
 
-    gap: 30px;
+    gap: 25px;
 
 }
 
@@ -94,7 +94,7 @@ body {
 
     text-transform: uppercase;
 
-    font-size: 13px;
+    font-size: 12px;
 
     font-weight: bold;
 
@@ -417,6 +417,9 @@ body {
     color:
         #666;
 
+    line-height:
+        1.6;
+
 }
 
 
@@ -655,6 +658,217 @@ body {
 
     line-height:
         1.5;
+
+}
+
+
+
+/* =========================
+   PRESUPUESTO
+========================= */
+
+.presupuesto {
+
+    padding:
+        80px 5%;
+
+    background:
+        #ffffff;
+
+}
+
+
+.form-presupuesto {
+
+    max-width:
+        950px;
+
+    margin:
+        auto;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap:
+        25px;
+
+    padding:
+        40px;
+
+    background:
+        #f6f3ee;
+
+    border:
+        1px solid #ddd;
+
+    border-radius:
+        10px;
+
+    box-shadow:
+        0 8px 25px
+        rgba(0,0,0,.08);
+
+}
+
+
+.campo {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+}
+
+
+.campo-completo {
+
+    grid-column:
+        1 / -1;
+
+}
+
+
+.campo label {
+
+    margin-bottom:
+        8px;
+
+    font-weight:
+        bold;
+
+    color:
+        #333;
+
+}
+
+
+.campo input,
+.campo select,
+.campo textarea {
+
+    width:
+        100%;
+
+    padding:
+        13px;
+
+    border:
+        1px solid #bbb;
+
+    border-radius:
+        6px;
+
+    background:
+        white;
+
+    font-size:
+        15px;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+}
+
+
+.campo textarea {
+
+    resize:
+        vertical;
+
+}
+
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+
+    outline:
+        none;
+
+    border-color:
+        #b86f32;
+
+    box-shadow:
+        0 0 0 2px
+        rgba(184,111,50,.15);
+
+}
+
+
+.aviso-bosquejo {
+
+    padding:
+        18px;
+
+    background:
+        #ebe5dc;
+
+    border-left:
+        4px solid #b86f32;
+
+    line-height:
+        1.6;
+
+    color:
+        #555;
+
+}
+
+
+.boton-form {
+
+    text-align:
+        center;
+
+}
+
+
+.btn-enviar {
+
+    border:
+        none;
+
+    background:
+        #17aa4b;
+
+    color:
+        white;
+
+    padding:
+        16px 30px;
+
+    border-radius:
+        7px;
+
+    font-size:
+        16px;
+
+    font-weight:
+        bold;
+
+    cursor:
+        pointer;
+
+    transition:
+        .3s;
+
+}
+
+
+.btn-enviar:hover {
+
+    background:
+        #128c3c;
+
+    transform:
+        translateY(-2px);
 
 }
 
@@ -1255,6 +1469,33 @@ body {
 
         height:
             360px;
+
+    }
+
+
+    .presupuesto {
+
+        padding:
+            55px 20px;
+
+    }
+
+
+    .form-presupuesto {
+
+        grid-template-columns:
+            1fr;
+
+        padding:
+            25px 20px;
+
+    }
+
+
+    .campo-completo {
+
+        grid-column:
+            auto;
 
     }
 
