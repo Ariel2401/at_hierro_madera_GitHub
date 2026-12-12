@@ -212,7 +212,25 @@
         <img src="img/trabajos/WhatsApp Image 2026-11-11 at 22.54.45 (1).jpeg" alt="Detalle de madera">
         <img src="img/trabajos/WhatsApp Image 2026-11-11 at 22.54.45.jpeg" alt="Vista posterior del escritorio">
     </div>
+<div style="display:flex; justify-content:center; gap:15px; padding:8px; background:#262626;">
 
+    <button type="button" aria-label="Foto anterior"
+        onclick="this.parentElement.previousElementSibling.scrollBy({left:-this.parentElement.previousElementSibling.clientWidth,behavior:'smooth'})"
+        style="background:transparent; color:white; border:0; font-size:24px; cursor:pointer;">
+        &#10094;
+    </button>
+
+    <span style="color:white; align-self:center; font-size:13px;">
+        Ver fotos
+    </span>
+
+    <button type="button" aria-label="Foto siguiente"
+        onclick="this.parentElement.previousElementSibling.scrollBy({left:this.parentElement.previousElementSibling.clientWidth,behavior:'smooth'})"
+        style="background:transparent; color:white; border:0; font-size:24px; cursor:pointer;">
+        &#10095;
+    </button>
+
+</div>
     <div class="trabajo-info">
         <h3>Escritorio de hierro y marmelero</h3>
         <p>Fabricación a medida. Estructura metálica negra y tapa de madera maciza de marmelero de 3 cm.</p>
